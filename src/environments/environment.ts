@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  weatherApiKey: ''
+  weatherApiKey: 'CHAVE_DE_DESENVOLVIMENTO',
 };
 
 /*
