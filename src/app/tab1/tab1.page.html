@@ -9,56 +9,60 @@
 <ion-content [fullscreen]="true">
 
   <div class="container">
-
     <h1>Sua Cidade Seu Clima (SCSC)</h1>
 
-    <h3>Integrantes</h3>
+    <div class="detalhes">
+      <h3>Integrantes</h3>
 
-    <p>Agatha Liz</p>
-    <p>Isabela Santiago</p>
-    <p>Júlia Rodrigues</p>
-    <p>Thalles Henrique</p>
-    <p>Yasmin de Jesus</p>
+      <div class="nomes">  
+        <p>Agatha Liz</p>
+        <p>Isabela Santiago</p>
+        <p>Júlia Rodrigues</p>
+        <p>Thalles Henrique</p>
+        <p>Yasmin de Jesus</p>
+      </div>
 
-    <h3>Proposta</h3>
+      <h3>Proposta</h3>
 
-    <p>
-      Um app onde será possível ver o clima da cidade selecionada
-    </p>
+      <p id="proposta">
+        Um app onde será possível ver o clima da cidade selecionada
+      </p>
+    </div>
 
-    <h3>Cidades Favoritas</h3>
+    <div class="favoritos">
+      <h3>Cidades Favoritas</h3>
 
-  <ion-card *ngFor="let city of favorites">
+      <ion-card *ngFor="let city of favorites" class="favoritosCard">
 
-  <ion-card-header>
-    <ion-card-title>
-      {{ city.name }}
-    </ion-card-title>
-  </ion-card-header>
+        <ion-card-header>
+          <ion-card-title>
+            {{ city.name }}
+          </ion-card-title>
+        </ion-card-header>
 
-  <ion-card-content>
+        <ion-card-content>
 
-    {{ city.main.temp }} °C
+          {{ city.main.temp }} °C
 
-    <ion-button
-      color="danger"
-      size="small"
-      (click)="removeFavorite(city)">
+          <ion-button
+            color="danger"
+            size="small"
+            (click)="removeFavorite(city)">
 
-      Remover
-    </ion-button>
+            Remover
+          </ion-button>
 
-    <ion-button
-      color="primary"
-      size="small"
-      (click)="openDetails(city)">
+          <ion-button
+            color="tertiary"
+            size="small"
+            (click)="openDetails(city)">
 
-      Detalhes
-    </ion-button>
+            Detalhes
+          </ion-button>
 
-  </ion-card-content>
-
-</ion-card>
+        </ion-card-content>
+      </ion-card>
+    </div>
   </div>
 
 </ion-content>

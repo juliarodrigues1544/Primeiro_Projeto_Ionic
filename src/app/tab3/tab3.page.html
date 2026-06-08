@@ -18,35 +18,36 @@
 
       <h1>{{ weatherData.main.temp }} °C</h1>
 
-      <p>
-        Sensação térmica:
-        {{ weatherData.main.feels_like }} °C
-      </p>
+      <div class="detalhes">
+        <p>
+          Sensação térmica:
+          {{ weatherData.main.feels_like }} °C
+        </p>
 
-      <p>
-        Umidade:
-        {{ weatherData.main.humidity }}%
-      </p>
+        <p>
+          Umidade:
+          {{ weatherData.main.humidity }}%
+        </p>
 
-      <p>
-        Pressão:
-        {{ weatherData.main.pressure }} hPa
-      </p>
+        <p>
+          Pressão:
+          {{ weatherData.main.pressure }} hPa
+        </p>
 
-      <p>
-        Velocidade do vento:
-        {{ weatherData.wind.speed }} km/h
-      </p>
+        <p>
+          Velocidade do vento:
+          {{ weatherData.wind.speed }} km/h
+        </p>
 
-      <p>
-        Clima:
-        {{ weatherData.weather[0].description }}
-      </p>
+        <p>
+          Clima:
+          {{ weatherData.weather[0].description }}
+        </p>
 
-      <img
-        [src]="'https://openweathermap.org/img/wn/' + weatherData.weather[0].icon + '@2x.png'"
-      >
-
+        <img
+          [src]="'https://openweathermap.org/img/wn/' + weatherData.weather[0].icon + '@2x.png'"
+        >
+      </div>
     </ion-card-content>
 
   </ion-card>

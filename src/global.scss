@@ -35,3 +35,29 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+
+/*CSS do app*/
+ion-content {
+  --background: linear-gradient(to bottom, #cfe0f0, #5a8e91);
+}
+
+ion-title {
+  font-weight: 600 !important;
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+ion-tab-bar, ion-toolbar {
+    --background: #11292C; 
+    --color: #abc7df;
+}
+
+ion-tab-button.tab-selected {
+    color:#2dc7cf;
+    --ripple-color: #2dc7cf;
+}
+
+ion-tab-button:hover ion-icon,
+ion-tab-button:hover ion-label {
+  color: #0de4f0 !important;
+}

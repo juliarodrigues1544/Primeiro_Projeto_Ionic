@@ -1,11 +1,12 @@
-ion-content {
-  --background: linear-gradient(to bottom, #cfe0f0, #5a8e91);
-}
-
 ion-item {
   --background: white;
   border-radius: 15px;
   margin-top: 20px;
+}
+
+ion-input {
+  color: #11292C;
+  font-weight:normal;
 }
 
 ion-button {
@@ -16,30 +17,33 @@ ion-button {
 }
 
 ion-card {
-  margin-top: 30px;
+  margin-top: 2rem;
+  padding: 1rem;
   border-radius: 25px;
   text-align: center;
-  padding: 10px;
-
-  background: rgba(255, 255, 255, 0.9);
-
+  background-color: #11292C;
   backdrop-filter: blur(10px);
-
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
 ion-card-title {
+  color: #abc7df;
   font-size: 1.5rem;
   font-weight: bold;
 }
 
 h2 {
+  color: #6aa7dd;
   font-size: 3rem;
-  margin: 10px 0;
+  margin: 1rem 0;
+}
+
+p {
+  color: #abc7df;
 }
 
 img {
-  width: 120px;
+  width: 8rem;
   margin: auto;
 }
 

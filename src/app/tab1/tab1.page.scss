@@ -1,6 +1,4 @@
 ion-content {
-  --background: linear-gradient(to bottom, #cfe0f0, #5a8e91);
-
   color: white;
 
   display: flex;
@@ -15,20 +13,69 @@ ion-content {
 }
 
 h1 {
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-radius: 1rem;
+  background-color: #11292C;
   font-size: 2.2rem;
   font-weight: bold;
-  margin-bottom: 30px;
-  color:#223a3b
+  color:#abc7df;
+}
+
+.detalhes {
+  margin: 2rem 0;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: #11292C;
 }
 
 h3 {
-  margin-top: 25px;
   font-size: 1.3rem;
   font-weight: bold;
-  color:#223a3b
+  color:#abc7df
+}
+
+.nomes {
+  padding: 1rem;
+  background-color: #193538;
+  border-radius: 0.5rem;
+}
+
+#proposta {
+  margin-bottom: 1.4rem;
+  padding: 1rem;
+  background-color: #193538;
+  border-radius: 0.5rem;
 }
 
 p {
+  padding: 0.2rem;
   font-size: 1rem;
-  margin: 5px 0;
+  margin: 0.4rem 0;
+}
+
+.favoritos {
+  padding: 1rem;
+  background-color: #11292C;
+  border-radius: 1rem;
+}
+
+.favoritosCard {
+  margin-top: 2rem;
+  background-color: #193538;
+  border-radius: 1rem;
+}
+
+.favoritosCard ion-card-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color:#abc7df
+}
+
+.favoritosCard ion-card-content {
+  padding-top: 1rem;
+  margin: 1rem;
+  border-radius: 0.5rem;
+  background-color: #193538;
+  color: white;
 }
